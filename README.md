@@ -14,13 +14,14 @@ A complete five-page HTML website.
 
 ![Screenshot of the Home Page](images/screenshot.png)
 
+
 ## List of Pages
 
-1. **Home Page**
-2. **About Page**
-3. **Team Page**
-4. **Services Page**
-5. **Contact Us Page**
+1. **Home Page** - Contains full landmark structure, hero section, three-column features section, three testimonials.
+2. **About Page** - Contains company history containing year/event pairs,mission statement,values sections and address.
+3. **Team Page** - Contains twelve team member cards - each with a figure ,name,role,bio and grouped into two departments. Address also included.
+4. **Services Page** - Contains three service articles and a comparison table of the three services across ten criteria.
+5. **Contact Us Page** - Contains a full accessible contact form. Included an iframe Google Maps embed with title attribute. Added a physical address.
 
 ## Tech Used
 
